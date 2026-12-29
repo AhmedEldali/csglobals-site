@@ -11,7 +11,8 @@ export const COMPANY = {
   addressEn: "Arab Republic of Egypt",
   email: "admin@csglobals.com",   // contact, complaints and data requests
   phone: "+20 111 952 0207",
-  taxId: "778-514-897",   // Egyptian tax registration number
+  taxId: "778-514-897",   // tax card (البطاقة الضريبية)
+  commercialRegistry: "229000",
   // The platform technology is provided by:
   providerAr: "ماجيك بوت لاستشارات تقنية المعلومات (أبوظبي، الإمارات)",
   providerEn: "Magic Bot Information Technology Consultancy (Abu Dhabi, UAE)",
@@ -20,6 +21,7 @@ export const COMPANY = {
 export const LINKS = {
   email: `mailto:${COMPANY.email}`,
   telegram: "https://t.me/CsGlobals_Bot",
+  whatsapp: "https://wa.me/201119520207",
   centerSignup: "https://ops.csglobals.com/signup/?country=EG",
   centerLogin: "https://ops.csglobals.com/staff/login",
 };
