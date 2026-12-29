@@ -30,7 +30,8 @@ export function Footer() {
           <p>البطاقة الضريبية رقم <bdi dir="ltr">{COMPANY.taxId}</bdi> · السجل التجاري رقم <bdi dir="ltr">{COMPANY.commercialRegistry}</bdi></p>
           <p>{COMPANY.addressAr}</p>
           <p><a href={LINKS.email} className="text-red-500 hover:underline" dir="ltr">{COMPANY.email}</a></p>
-          <p>هاتف وواتساب: <a href={LINKS.whatsapp} className="text-red-500 hover:underline"><bdi dir="ltr">{COMPANY.phone}</bdi></a></p>
+          <p>هاتف المركز: <a href={LINKS.phone} className="text-red-500 hover:underline"><bdi dir="ltr">{COMPANY.phone}</bdi></a></p>
+          <p>واتساب: <a href={LINKS.whatsapp} className="text-red-500 hover:underline"><bdi dir="ltr">{COMPANY.whatsappNumber}</bdi></a></p>
         </div>
         <div className="flex flex-wrap content-start gap-x-6 gap-y-2 md:justify-end">
           <Link href="/privacy" className="hover:text-white">الخصوصية</Link>

@@ -10,7 +10,8 @@ export const COMPANY = {
   addressAr: "جمهورية مصر العربية",
   addressEn: "Arab Republic of Egypt",
   email: "admin@csglobals.com",   // contact, complaints and data requests
-  phone: "+20 111 952 0207",
+  phone: "+20 55 364 4077",        // center landline
+  whatsappNumber: "+20 111 952 0207",
   taxId: "778-514-897",   // tax card (البطاقة الضريبية)
   commercialRegistry: "229000",
   // The platform technology is provided by:
@@ -22,6 +23,7 @@ export const LINKS = {
   email: `mailto:${COMPANY.email}`,
   telegram: "https://t.me/CsGlobals_Bot",
   whatsapp: "https://wa.me/201119520207",
+  phone: "tel:+20553644077",
   centerSignup: "https://ops.csglobals.com/signup/?country=EG",
   centerLogin: "https://ops.csglobals.com/staff/login",
 };
