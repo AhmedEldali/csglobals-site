@@ -1,11 +1,11 @@
 "use client";
 import { useEffect } from "react";
 
-// Fades blocks marked data-reveal in as they scroll into view. Without
-// JavaScript, or with reduced motion, everything is simply visible.
+// Fades blocks marked data-reveal in as they scroll into view, on every
+// phone. With "reduce motion" on they fade without moving (globals.css).
+// Without JavaScript everything is simply visible.
 export default function Reveal() {
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const els = Array.from(document.querySelectorAll<HTMLElement>("[data-reveal]"));
     if (!("IntersectionObserver" in window) || !els.length) return;
     document.documentElement.classList.add("reveal-on");
