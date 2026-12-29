@@ -79,21 +79,21 @@ const EN: Copy = {
 };
 
 function Block({ c, lang }: { c: Copy; lang: "ar" | "en" }) {
-  const h2 = "mt-12 text-2xl font-semibold text-amber-300";
+  const h2 = "mt-12 text-2xl font-semibold text-red-500";
   return (
     <article lang={lang} dir={lang === "ar" ? "rtl" : "ltr"}>
-      <h1 className="text-3xl font-bold leading-tight md:text-4xl">{c.title}</h1>
+      <h1 className="csg-rise text-3xl font-bold leading-tight md:text-4xl">{c.title}</h1>
       <p className="mt-4 text-lg leading-relaxed text-slate-300">{c.lead}</p>
       <div className="mt-6 flex flex-wrap gap-3">
-        <a href={LINKS.centerSignup} className="rounded-xl bg-amber-400 px-5 py-3 font-semibold text-black hover:bg-amber-300">{c.cta}</a>
+        <a href={LINKS.centerSignup} className="rounded-xl bg-red-600 px-5 py-3 font-semibold text-white hover:bg-red-500">{c.cta}</a>
         <a href={LINKS.telegram} className="rounded-xl border border-white/30 px-5 py-3 font-semibold hover:border-white">{c.bot}</a>
       </div>
 
       <h2 className={h2}>{c.how}</h2>
       <ol className="mt-4 grid gap-3 md:grid-cols-2">
         {c.steps.map((s, i) => (
-          <li key={s} className="flex gap-3 rounded-xl border border-white/10 bg-white/5 p-4 leading-relaxed text-slate-200">
-            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-amber-400 text-sm font-bold text-black">{i + 1}</span>
+          <li key={s} data-reveal className="flex gap-3 rounded-xl border border-white/10 bg-white/5 p-4 leading-relaxed text-slate-200">
+            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-red-600 text-sm font-bold text-white">{i + 1}</span>
             <span>{s}</span>
           </li>
         ))}
@@ -107,7 +107,7 @@ function Block({ c, lang }: { c: Copy; lang: "ar" | "en" }) {
       <h2 className={h2}>{c.pricing}</h2>
       <div className="mt-4 grid gap-4 md:grid-cols-2">
         {c.plans.map((p) => (
-          <div key={p.h} className="rounded-xl border border-white/10 bg-white/5 p-5">
+          <div key={p.h} data-reveal className="rounded-xl border border-white/10 bg-white/5 p-5">
             <h3 className="text-lg font-semibold">{p.h}</h3>
             <p className="mt-2 leading-relaxed text-slate-300">{p.p}</p>
           </div>
@@ -119,7 +119,7 @@ function Block({ c, lang }: { c: Copy; lang: "ar" | "en" }) {
         {c.joinSteps.map((s, i) => <li key={s} className="leading-relaxed text-slate-300">{i + 1}. {s}</li>)}
       </ol>
       <div className="mt-6">
-        <a href={LINKS.centerSignup} className="inline-block rounded-xl bg-amber-400 px-5 py-3 font-semibold text-black hover:bg-amber-300">{c.cta}</a>
+        <a href={LINKS.centerSignup} className="inline-block rounded-xl bg-red-600 px-5 py-3 font-semibold text-white hover:bg-red-500">{c.cta}</a>
       </div>
     </article>
   );

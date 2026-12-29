@@ -1,5 +1,5 @@
 // Shared facts and links for csglobals.com. One place to change them.
-// PENDING values must be filled before the site is published (scripts/check.mjs refuses to build with them).
+// PENDING values (if any) must be filled before the site is published (scripts/check.mjs refuses to build with them).
 export const PENDING = "PENDING";
 
 export const COMPANY = {
@@ -9,8 +9,9 @@ export const COMPANY = {
   licenceEn: "Licensed by the Ministry of Communications and Information Technology · Licence No. 1539 of 2026",
   addressAr: "جمهورية مصر العربية",
   addressEn: "Arab Republic of Egypt",
-  email: PENDING,   // contact, complaints and data requests
-  phone: PENDING,
+  email: "admin@csglobals.com",   // contact, complaints and data requests
+  phone: "+20 111 952 0207",
+  taxId: "778-514-897",   // Egyptian tax registration number
   // The platform technology is provided by:
   providerAr: "ماجيك بوت لاستشارات تقنية المعلومات (أبوظبي، الإمارات)",
   providerEn: "Magic Bot Information Technology Consultancy (Abu Dhabi, UAE)",

@@ -3,13 +3,14 @@ import { COMPANY, LINKS } from "./site";
 
 export function Header() {
   return (
-    <header dir="rtl" className="sticky top-0 z-10 border-b border-white/10 bg-[#0b1220]/90 backdrop-blur">
+    <header dir="rtl" className="sticky top-0 z-10 border-b border-white/10 bg-black/85 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        <a href="/" className="text-xl font-bold tracking-tight">
-          سي إس <span className="text-amber-400">جلوبال</span>
+        <a href="/" className="flex shrink-0 items-center gap-2 text-lg font-bold tracking-tight sm:text-xl">
+          <img src="/logo-sm.webp" alt="" width={36} height={36} className="rounded-full" />
+          <span className="whitespace-nowrap">سي إس <span className="text-red-500">جلوبال</span></span>
         </a>
-        <nav className="flex items-center gap-4 whitespace-nowrap text-sm text-slate-300">
-          <a href="/" className="hover:text-white">الرئيسية</a>
+        <nav className="flex items-center gap-3 whitespace-nowrap text-sm text-slate-300">
+          <a href="/" className="hidden hover:text-white sm:inline">الرئيسية</a>
           <a href="/centers" className="hover:text-white">للمراكز</a>
           <a href={LINKS.centerLogin} className="hover:text-white">دخول المراكز</a>
         </nav>
@@ -26,8 +27,9 @@ export function Footer() {
           <p className="font-semibold text-white">{COMPANY.nameAr}</p>
           <p dir="ltr" className="text-right">{COMPANY.nameEn}</p>
           <p>{COMPANY.licenceAr}</p>
+          <p>رقم التسجيل الضريبي: <bdi dir="ltr">{COMPANY.taxId}</bdi></p>
           <p>{COMPANY.addressAr}</p>
-          <p><a href={LINKS.email} className="text-amber-400 hover:underline" dir="ltr">{COMPANY.email}</a></p>
+          <p><a href={LINKS.email} className="text-red-500 hover:underline" dir="ltr">{COMPANY.email}</a></p>
           <p dir="ltr" className="text-right">{COMPANY.phone}</p>
         </div>
         <div className="flex flex-wrap content-start gap-x-6 gap-y-2 md:justify-end">
