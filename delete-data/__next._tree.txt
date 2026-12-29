@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/1d6487mjxukma.css","style"]
+:HL["/_next/static/chunks/3h6iefccf-69o.css","style"]
 :HL["/fonts/cairo.css","style"]
 :HL["/logo-sm.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"delete-data","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"9jUJVfQy7GtERJZ1z1FiY"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"delete-data","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"jDwWY0jdOIT4lzHU-fIRe"}
