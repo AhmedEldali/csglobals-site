@@ -11,8 +11,9 @@ export function Header() {
         </a>
         <nav className="flex items-center gap-3 whitespace-nowrap text-sm text-slate-300">
           <a href="/" className="hidden hover:text-white sm:inline">الرئيسية</a>
+          <a href="/#public" className="hover:text-white">للجمهور</a>
           <a href="/centers" className="hover:text-white">للمراكز</a>
-          <a href={LINKS.centerLogin} className="hover:text-white">دخول المراكز</a>
+          <a href={LINKS.centerLogin} className="hidden hover:text-white sm:inline">دخول المراكز</a>
         </nav>
       </div>
     </header>
